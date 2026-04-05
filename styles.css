@@ -1,0 +1,76 @@
+body {
+    background-image: url('img/squares_blue_bg.jpg');
+}
+
+.row {
+    align-items: flex-start;
+    display: flex;
+    gap: 10px;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#myHeader {
+    font-family: 'Hachi Maru Pop';
+    width: 800px;
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    color: rgb(180, 124, 155);
+    align-content: center;
+}
+
+#Banner {
+    background-color: white;
+    align-content: center;
+    display: inline-block;
+    font-family: 'Hachi Maru Pop';
+    color: rgb(180, 124, 155);
+    width: 540px;
+    text-align: center;
+    margin: 20px;
+    height: 130px;
+}
+
+#ContentTable {
+    background-color: white;
+    font-family: 'Hachi Maru Pop';
+    color: rgb(180, 124, 155);
+    width: 150px;
+    display: inline-block;
+    align-content: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+#Introduction {
+    background-color: white;
+    font-family: 'Hachi Maru Pop';
+    color: rgb(180, 124, 155);
+    display: inline-block;
+    width: 800px;
+    padding: 30px;
+}
+
+#Contact {
+    background-color: white;
+    font-family: 'Hachi Maru Pop';
+    color: rgb(180, 124, 155);
+    display: inline-block;
+    text-align: center;
+    width: 340px;
+}
+
+#UpdateLog {
+    background-color: white;
+    font-family: 'Hachi Maru Pop';
+    color: rgb(180, 124, 155);
+    display: inline-block;
+    text-align: center;
+    height: auto;
+}
